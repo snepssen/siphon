@@ -28,6 +28,7 @@
   --eco-sitecore: #b9c3d0;
   --eco-companion: #ff8ab8;
   --eco-speechcore: #6ed9a0;
+  --eco-stem: #c8e35a;
   --eco-workshopcore: #d9bf8f;
   --eco-current: var(--eco-protoke);
   --ground: #121212;
@@ -80,6 +81,7 @@
     --eco-sitecore: #475366;
     --eco-companion: #a04e6e;
     --eco-speechcore: #0f7923;
+    --eco-stem: #566600;
   --eco-workshopcore: #7a5a22;
     --eco-workshopcore: #7a5a22;
     --ground: #f5f5f7;
@@ -120,6 +122,7 @@
   --eco-sitecore: #475366;
   --eco-companion: #a04e6e;
   --eco-speechcore: #0f7923;
+  --eco-stem: #566600;
   --ground: #f5f5f7;
   --surface: #ffffff;
   --raise: #e8e8ed;
@@ -156,6 +159,7 @@ body[data-project="voice-core"] { --eco-current: var(--eco-voicecore); }
 body[data-project="speech-core"] { --eco-current: var(--eco-speechcore); }
 body[data-project="site-core"] { --eco-current: var(--eco-sitecore); }
 body[data-project="workshop-core"] { --eco-current: var(--eco-workshopcore); }
+body[data-project="stem-forge"] { --eco-current: var(--eco-stem); }
 /* Set where the accent is, not on :root: a var() resolves where it is
    declared, so on :root every page would glow in the default accent. */
 body { --eco-glow: var(--eco-current); }

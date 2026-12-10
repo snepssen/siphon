@@ -5,8 +5,8 @@
   },
   "grid": {
     "kicker": "The wider workshop",
-    "heading": "Nine projects, five foundations, one local-first practice.",
-    "intro": "Move between guided-meditation authoring, measured speech, live interpreting, a voice companion, lyric video, delivery validation, keeping a Downloads folder empty, and the small field tools that support all of them, on one voice, one speech engine and one hearing layer they share.",
+    "heading": "Ten projects, five foundations, one local-first practice.",
+    "intro": "Move between guided-meditation authoring, measured speech, live interpreting, a voice companion, lyric video, remixing songs for small speakers, delivery validation, keeping a Downloads folder empty, and the small field tools that support all of them, on one voice, one speech engine and one hearing layer they share.",
     "foundations": {
       "kicker": "Foundations",
       "intro": "The parts the projects are built from. They have no page of their own: each is a repository, and the projects are where you see them at work."
@@ -112,6 +112,20 @@
       "built_on": [
         "workshop-core"
       ]
+    },
+    {
+      "slug": "stem-forge",
+      "name": "Stem Forge",
+      "url": "https://snepssen.github.io/stem-forge/",
+      "index": "MIXING",
+      "support": {
+        "macOS": "runs",
+        "Linux": "runs"
+      },
+      "glyph": "mix → 5 stems",
+      "blurb": "Split a finished Suno song into stems, and mix and master it again for the speakers people actually use.",
+      "repo": "https://github.com/snepssen/stem-forge",
+      "accent": "--eco-stem"
     },
     {
       "slug": "siphon",
